@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1 x 1: the ring of the lower earbud around the mode. A tap changes mode. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent">
+    <FrameLayout android:id="@+id/next" android:layout_width="48dp" android:layout_height="48dp" android:layout_gravity="center"
+        android:background="@drawable/disc">
+        <ProgressBar android:id="@+id/lower_ring" style="@style/Ring" android:layout_width="48dp" android:layout_height="48dp"
+            android:progressDrawable="@drawable/ring" />
+        <ImageView android:id="@+id/dot_icon" android:layout_width="48dp" android:layout_height="48dp" android:padding="13dp"
+            android:src="@drawable/ic_buds" android:tint="@color/text" />
+    </FrameLayout>
+</FrameLayout>

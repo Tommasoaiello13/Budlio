@@ -1,0 +1,20 @@
+# Build output
+build/
+__pycache__/
+
+# Signing keys: whoever holds them can publish updates of your app
+*.p12
+*.jks
+*.keystore
+password.txt
+keys/
+
+# Android tools downloaded by tools/fetch_android_tools.py
+android-tools/
+
+# Local files
+*.bak*
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

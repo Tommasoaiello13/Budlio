@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 2 x 2: the three batteries and a button that changes mode. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:gravity="center_vertical" android:orientation="vertical">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp"
+        android:baselineAligned="false" android:orientation="horizontal">
+        <LinearLayout android:id="@+id/left_cell" style="@style/Cell">
+            <FrameLayout android:layout_width="48dp" android:layout_height="48dp" android:background="@drawable/disc">
+                <ProgressBar android:id="@+id/left_ring" style="@style/Ring" android:layout_width="48dp" android:layout_height="48dp"
+                    android:progressDrawable="@drawable/ring" />
+                <TextView android:id="@+id/left_percent" style="@style/Percent" android:textSize="12sp" />
+            </FrameLayout>
+            <TextView android:id="@+id/left_label" style="@style/LabelOnWallpaper" android:text="@string/left" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/right_cell" style="@style/Cell">
+            <FrameLayout android:layout_width="48dp" android:layout_height="48dp" android:background="@drawable/disc">
+                <ProgressBar android:id="@+id/right_ring" style="@style/Ring" android:layout_width="48dp" android:layout_height="48dp"
+                    android:progressDrawable="@drawable/ring" />
+                <TextView android:id="@+id/right_percent" style="@style/Percent" android:textSize="12sp" />
+            </FrameLayout>
+            <TextView android:id="@+id/right_label" style="@style/LabelOnWallpaper" android:text="@string/right" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:baselineAligned="false" android:orientation="horizontal">
+        <LinearLayout android:id="@+id/box_cell" style="@style/Cell">
+            <FrameLayout android:layout_width="48dp" android:layout_height="48dp" android:background="@drawable/disc">
+                <ProgressBar android:id="@+id/box_ring" style="@style/Ring" android:layout_width="48dp" android:layout_height="48dp"
+                    android:progressDrawable="@drawable/ring" />
+                <TextView android:id="@+id/box_percent" style="@style/Percent" android:textSize="12sp" />
+            </FrameLayout>
+            <TextView android:id="@+id/box_label" style="@style/LabelOnWallpaper" android:text="@string/box" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/next" style="@style/Cell">
+            <ImageView android:id="@+id/next_icon" style="@style/ModeIcon" android:layout_width="48dp" android:layout_height="48dp"
+                android:padding="12dp" android:src="@drawable/ic_buds" />
+            <TextView android:id="@+id/next_label" style="@style/LabelOnWallpaper" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

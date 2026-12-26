@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Neutral surfaces, then the palettes. The phone palette is the one Android takes from the wallpaper. -->
+<resources>
+    <color name="bg">#FFF2F3F2</color>
+    <color name="card">#FFFFFFFF</color>
+    <color name="line">#FFDCDEDC</color>
+    <color name="text">#FF000000</color>
+    <color name="text_soft">#FF5F5F5F</color>
+    <color name="idle">#FFF2F3F2</color>
+    <color name="track">#FFDCDEDC</color>
+    <color name="on_mode">#FFFFFFFF</color>
+    <color name="pending">#FFC9CCC9</color>
+    <color name="low">#FFD82323</color>
+    <color name="ripple">#22000000</color>
+    <color name="logo">#FF17603F</color>
+    <color name="accent_green">#FF17603F</color>
+    <color name="right_green">#FF2B7A89</color>
+    <color name="box_green">#FF8A7430</color>
+    <color name="active_green">#FF17603F</color>
+    <color name="accent_plum">#FF8A3358</color>
+    <color name="right_plum">#FF4B62A8</color>
+    <color name="box_plum">#FF8C6A2F</color>
+    <color name="active_plum">#FF8A3358</color>
+    <color name="accent_phone">@android:color/system_accent1_600</color>
+    <color name="right_phone">@android:color/system_accent3_600</color>
+    <color name="box_phone">@android:color/system_accent2_600</color>
+    <color name="active_phone">@android:color/system_accent1_600</color>
+</resources>

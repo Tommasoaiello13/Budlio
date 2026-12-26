@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 3 x 1: the four modes. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:gravity="center_vertical" android:orientation="vertical">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:baselineAligned="false" android:orientation="horizontal">
+        <LinearLayout android:id="@+id/transparency" style="@style/Cell">
+            <ImageView android:id="@+id/transparency_icon" style="@style/ModeIcon" android:layout_width="48dp" android:layout_height="48dp"
+                android:padding="12dp" android:src="@drawable/ic_transparency" />
+            <TextView android:id="@+id/transparency_label" style="@style/LabelOnWallpaper" android:text="@string/transparency" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/adaptive" style="@style/Cell">
+            <ImageView android:id="@+id/adaptive_icon" style="@style/ModeIcon" android:layout_width="48dp" android:layout_height="48dp"
+                android:padding="12dp" android:src="@drawable/ic_adaptive" />
+            <TextView android:id="@+id/adaptive_label" style="@style/LabelOnWallpaper" android:text="@string/adaptive" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/anc" style="@style/Cell">
+            <ImageView android:id="@+id/anc_icon" style="@style/ModeIcon" android:layout_width="48dp" android:layout_height="48dp"
+                android:padding="12dp" android:src="@drawable/ic_anc" />
+            <TextView android:id="@+id/anc_label" style="@style/LabelOnWallpaper" android:text="@string/anc" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/off" style="@style/Cell">
+            <ImageView android:id="@+id/off_icon" style="@style/ModeIcon" android:layout_width="48dp" android:layout_height="48dp"
+                android:padding="12dp" android:src="@drawable/ic_off" />
+            <TextView android:id="@+id/off_label" style="@style/LabelOnWallpaper" android:text="@string/off" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

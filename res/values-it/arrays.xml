@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A list named _hints explains the entries of the list before it. -->
+<resources>
+    <string-array name="hold_actions"><item>Regola il volume</item><item>Assistente del telefono</item><item>Parla con qualcuno</item><item>Cambia modalità di ascolto</item><item>Nessuna azione</item></string-array>
+    <string-array name="hold_actions_hints"><item>Il sinistro lo abbassa, il destro lo alza. Ripeti entro 3,5 secondi per variazioni più ampie.</item><item>Apre l’assistente selezionato sul telefono, per esempio Gemini.</item><item>Mette in pausa la musica e attiva Trasparenza. Ripeti per tornare allo stato precedente.</item><item>Passa alla successiva tra le modalità selezionate.</item><item>La pressione lunga non ha effetto su questo lato.</item></string-array>
+    <string-array name="volume_limits"><item>Spento</item><item>30%</item><item>50%</item><item>70%</item></string-array>
+    <string-array name="timer_times"><item>Spento</item><item>5 minuti</item><item>15 minuti</item><item>30 minuti</item><item>60 minuti</item></string-array>
+    <string-array name="duck_levels"><item>Automatico</item><item>Del 30%</item><item>Del 50%</item><item>Del 70%</item><item>Del 90%</item></string-array>
+    <string-array name="duck_levels_hints"><item>La riduzione è decisa dal telefono.</item><item>Lieve: il volume 10 diventa 7.</item><item>Media: il volume 10 diventa 5.</item><item>Forte: il volume 10 diventa 3.</item><item>Quasi muto: il volume 10 diventa 1.</item></string-array>
+    <string-array name="levels"><item>Più isolamento</item><item>Medio</item><item>Più ambiente</item></string-array>
+    <string-array name="levels_hints"><item>Riduce di più i suoni esterni. Adatto alla concentrazione.</item><item>Equilibrio tra isolamento e ascolto dell’ambiente.</item><item>Voci e traffico si sentono meglio. Adatto a chi cammina all’aperto.</item></string-array>
+    <string-array name="hold_times"><item>Standard</item><item>Breve</item><item>Minima</item></string-array>
+    <string-array name="hold_times_hints"><item>Richiede la pressione più lunga e riduce le attivazioni accidentali.</item><item>L’azione si avvia con una pressione meno prolungata.</item><item>L’azione si avvia prima, ma una pressione breve eseguita lentamente può risultare lunga.</item></string-array>
+    <string-array name="click_gaps"><item>Standard</item><item>Lungo</item><item>Massimo</item></string-array>
+    <string-array name="click_gaps_hints"><item>Le due pressioni devono essere ravvicinate. La pressione singola risponde prima.</item><item>Lascia più tempo tra le due pressioni. La pressione singola risponde poco dopo.</item><item>Lascia il tempo massimo tra le due pressioni. La pressione singola ha la risposta più lenta.</item></string-array>
+    <string-array name="swipe_gaps"><item>Standard</item><item>Lungo</item><item>Massimo</item></string-array>
+    <string-array name="swipe_gaps_hints"><item>Consente scorrimenti consecutivi e regolazioni rapide.</item><item>Riduce le modifiche accidentali; gli scorrimenti consecutivi richiedono più tempo.</item><item>Massima protezione dalle modifiche accidentali, ma regolazione più lenta.</item></string-array>
+    <string-array name="call_actions"><item>Una pressione termina, due silenziano</item><item>Una pressione silenzia, due terminano</item></string-array>
+    <string-array name="microphones"><item>Automatico</item><item>Sempre destro</item><item>Sempre sinistro</item></string-array>
+    <string-array name="microphones_hints"><item>Gli auricolari scelgono il lato da usare. Opzione consigliata.</item><item>Usa sempre il microfono destro, anche se togli quell’auricolare.</item><item>Usa sempre il microfono sinistro, anche se togli quell’auricolare.</item></string-array>
+    <string-array name="tone_levels"><item>Basso, 15%</item><item>Medio, 50%</item><item>Alto, 100%</item></string-array>
+    <string-array name="equalizers"><item>Dal telefono</item><item>Personalizzato</item></string-array>
+    <string-array name="equalizers_hints"><item>Gli auricolari mantengono il suono originale. La regolazione avviene sul telefono.</item><item>Regola bassi, medi e alti qui sotto. I valori restano memorizzati negli auricolari.</item></string-array>
+    <string-array name="call_actions_hints"><item>Terminare è immediato, ma una pressione accidentale chiude la chiamata.</item><item>Silenziare è immediato e il rischio di terminare per errore è minore.</item></string-array>
+</resources>

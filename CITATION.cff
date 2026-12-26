@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use Budlio in a publication, please cite it as below."
+type: software
+title: "Budlio: AirPods controls for Android"
+version: 0.9.12
+date-released: "2026-12-26"
+authors:
+  - alias: TommasoAiello13
+license: GPL-3.0-only
+repository-code: "https://github.com/TommasoAiello13/Budlio"

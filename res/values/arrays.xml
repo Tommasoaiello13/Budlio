@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A list named _hints explains the entries of the list before it. -->
+<resources>
+    <string-array name="hold_actions"><item>Change the volume</item><item>Phone assistant</item><item>Talk to someone</item><item>Change listening mode</item><item>Nothing</item></string-array>
+    <string-array name="hold_actions_hints"><item>Left lowers it, right raises it. Repeat within 3.5 seconds for larger steps.</item><item>Opens the assistant selected on the phone, for example Gemini.</item><item>Pauses the music and turns on Transparency. Repeat to go back.</item><item>Switches to the next of the selected modes.</item><item>The long press has no effect on this side.</item></string-array>
+    <string-array name="volume_limits"><item>Off</item><item>30%</item><item>50%</item><item>70%</item></string-array>
+    <string-array name="timer_times"><item>Off</item><item>5 minutes</item><item>15 minutes</item><item>30 minutes</item><item>60 minutes</item></string-array>
+    <string-array name="duck_levels"><item>Automatic</item><item>By 30%</item><item>By 50%</item><item>By 70%</item><item>By 90%</item></string-array>
+    <string-array name="duck_levels_hints"><item>The reduction is set by the phone.</item><item>Slight: volume 10 becomes 7.</item><item>Medium: volume 10 becomes 5.</item><item>Strong: volume 10 becomes 3.</item><item>Almost silent: volume 10 becomes 1.</item></string-array>
+    <string-array name="levels"><item>Quieter</item><item>Medium</item><item>More open</item></string-array>
+    <string-array name="levels_hints"><item>Outside sounds are reduced more. Suited to concentration.</item><item>A balance between isolation and awareness.</item><item>Voices and traffic are easier to hear. Suited to walking outdoors.</item></string-array>
+    <string-array name="hold_times"><item>Standard</item><item>Short</item><item>Shortest</item></string-array>
+    <string-array name="hold_times_hints"><item>Requires the longest hold and reduces accidental activations.</item><item>The action starts after a shorter hold.</item><item>The action starts soonest, but a slow short press may be read as long.</item></string-array>
+    <string-array name="click_gaps"><item>Standard</item><item>Long</item><item>Longest</item></string-array>
+    <string-array name="click_gaps_hints"><item>The two presses must be close together. The single press responds soonest.</item><item>Allows more time between the two presses. The single press responds slightly later.</item><item>Allows the most time between the two presses. The single press responds latest.</item></string-array>
+    <string-array name="swipe_gaps"><item>Standard</item><item>Long</item><item>Longest</item></string-array>
+    <string-array name="swipe_gaps_hints"><item>Allows consecutive swipes and quick volume changes.</item><item>Reduces accidental changes; consecutive swipes take longer.</item><item>Best protection from accidental changes, but the slowest adjustment.</item></string-array>
+    <string-array name="call_actions"><item>One press hangs up, two mute</item><item>One press mutes, two hang up</item></string-array>
+    <string-array name="microphones"><item>Automatic</item><item>Always right</item><item>Always left</item></string-array>
+    <string-array name="microphones_hints"><item>The earbuds choose the side to use. Recommended.</item><item>Always uses the right microphone, even if you remove that earbud.</item><item>Always uses the left microphone, even if you remove that earbud.</item></string-array>
+    <string-array name="tone_levels"><item>Low, 15%</item><item>Medium, 50%</item><item>High, 100%</item></string-array>
+    <string-array name="equalizers"><item>From the phone</item><item>Custom</item></string-array>
+    <string-array name="equalizers_hints"><item>The earbuds keep their original sound. Adjust it from the phone.</item><item>Adjust bass, mids and treble below. The values are stored in the earbuds.</item></string-array>
+    <string-array name="call_actions_hints"><item>Hanging up is immediate, but an accidental press ends the call.</item><item>Muting is immediate, and accidental hang-ups are less likely.</item></string-array>
+</resources>

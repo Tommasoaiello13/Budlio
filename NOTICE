@@ -1,0 +1,72 @@
+Budlio
+Copyright (C) 2026 TommasoAiello13
+Source code: https://github.com/TommasoAiello13/Budlio
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License, version 3 only, as published by
+the Free Software Foundation, with the additional terms below.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE. See the LICENSE file for details.
+
+
+ADDITIONAL TERMS under section 7 of the GNU General Public License, version 3
+
+1. Section 7(b). You must preserve the copyright notices, this NOTICE file and
+   the attribution "Based on Budlio" in the source code and in the Appropriate
+   Legal Notices displayed by works containing this material.
+
+2. Section 7(c). You must not misrepresent the origin of this material.
+   Modified versions must be marked in reasonable ways as different from the
+   original Budlio.
+
+3. Section 7(e). No rights are granted under trademark law to use the name
+   "Budlio" or the Budlio icon, except to state truthfully where the material
+   comes from.
+
+These terms apply only to the material added by TommasoAiello13. They do not apply
+to the third-party code listed below.
+
+
+THIRD-PARTY CODE
+
+CAPod
+  https://github.com/d4rken-org/capod
+  Commit 1c2bb94924bb742c25064cff54807483cf4c772b
+  Copyright (C) the CAPod authors. GNU General Public License, version 3.
+  Translated from Kotlin to Java, adapted and modified for Budlio, 2026-12-25.
+
+  src/app/budlio/L2cap.java is based on:
+    HiddenApiBypass.kt, ArtMirror.kt, NeverCall.java, L2capSocketFactory.kt
+  src/app/budlio/Aap.java is based on:
+    DefaultAapDeviceProfile.kt, AapPacket.kt, AapPodState.kt, AapControlId.kt,
+    StemPressEvent.kt, StemConfigSender.kt
+  src/app/budlio/Sound.java contains parts based on:
+    ConversationAwarenessEvent.kt, ConversationReaction.kt, MediaControl.kt,
+    SleepReaction.kt
+  test/AapTest.java uses sample frames from:
+    AirPodsPro3AapSessionTest.kt, DefaultAapDeviceProfileTest.kt
+
+AndroidHiddenApiBypass
+  https://github.com/LSPosed/AndroidHiddenApiBypass
+  Copyright (C) 2021-2025 LSPosed. Apache License, version 2.0.
+  The CAPod files used in L2cap.java are based on this project.
+  The full text is in LICENSES/Apache-2.0.txt.
+
+
+FONTS
+
+Plus Jakarta Sans, Copyright 2020 The Plus Jakarta Sans Project Authors
+  (https://github.com/tokotype/PlusJakartaSans)
+Under the SIL Open Font License, version 1.1. It is not covered by the GNU GPL.
+The files were subset and converted to TTF. The licence text is in
+LICENSES/OFL-1.1.txt.
+
+
+TRADEMARKS
+
+Budlio is an independent project. It has not been authorized, sponsored, or
+otherwise approved by Apple Inc. or Google LLC, and is not affiliated with them.
+AirPods and Siri are trademarks of Apple Inc., registered in the U.S. and other
+countries and regions. Android, Google and Gemini are trademarks of Google LLC.

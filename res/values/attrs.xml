@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The colours of the chosen palette, for the app only: widgets and notification cannot read them. -->
+<resources>
+    <attr name="accent" format="color" />
+    <attr name="right" format="color" />
+    <attr name="box" format="color" />
+    <attr name="active" format="color" />
+</resources>

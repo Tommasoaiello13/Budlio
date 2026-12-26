@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Dialog" parent="@android:style/Theme.DeviceDefault.Dialog.Alert">
+        <item name="android:colorAccent">?attr/active</item>
+        <item name="android:colorControlActivated">?attr/active</item>
+    </style>
+</resources>

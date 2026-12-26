@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The closed notification. Android leaves it 48dp of height. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:gravity="center_vertical" android:orientation="horizontal">
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+        android:orientation="vertical">
+        <TextView android:id="@+id/closed_title" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:fontFamily="@font/jakarta" android:maxLines="1" android:ellipsize="end"
+            android:textColor="@color/text" android:textSize="15sp" android:textStyle="bold" />
+        <TextView android:id="@+id/closed_text" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:fontFamily="@font/jakarta" android:maxLines="1" android:ellipsize="end"
+            android:textColor="@color/text_soft" android:textSize="12sp" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/closed_controls" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:orientation="horizontal">
+            <FrameLayout android:layout_width="40dp" android:layout_height="40dp" android:layout_marginStart="8dp">
+                <ProgressBar android:id="@+id/lower_ring" style="@style/Ring" android:layout_width="40dp" android:layout_height="40dp"
+                    android:progressDrawable="@drawable/ring_small" />
+                <TextView android:id="@+id/lower_percent" style="@style/Percent" android:textSize="10sp" />
+            </FrameLayout>
+            <FrameLayout android:id="@+id/next" android:layout_width="40dp" android:layout_height="40dp" android:layout_marginStart="12dp">
+                <ImageView android:id="@+id/next_icon" style="@style/ModeIcon" android:layout_width="40dp" android:layout_height="40dp"
+                    android:padding="9dp" android:src="@drawable/ic_buds" />
+            </FrameLayout>
+    </LinearLayout>
+</LinearLayout>
